@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 26b7f77165cfe16db6bc816f83ba6bfdf9c925d4
+source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
 workflow-type: tm+mt
 source-wordcount: '872'
 ht-degree: 35%
@@ -47,11 +47,11 @@ CX Enterprise의 중앙 인터페이스 및 관리를 위해 설명서 업데이
 
 ## 2026년 7월
 
-* 조직 전환기에서 게스트 사용자에 대한 계정 전환을 포함하여 [페더레이션 게스트 액세스](https://helpx.adobe.com/kr/business/enterprise/using/federated-guest-access.html)의 CX Enterprise 지원에 대한 [2026년 7월 릴리스 정보](release-notes.md)가 추가되었습니다.
+* 조직 전환기에서 게스트 사용자에 대한 계정 전환을 포함하여 [페더레이션 게스트 액세스](https://helpx.adobe.com/business/enterprise/using/federated-guest-access.html)의 CX Enterprise 지원에 대한 [2026년 7월 릴리스 정보](release-notes.md)가 추가되었습니다.
 
 ## 2026년 6월
 
-* 개요, 사용자, 피드백 및 AI 크레딧 보기, 대화 재생 및 거버넌스 사용자를 위한 권한을 포함하여 라이선스 사용 및 Agentic AI 모니터링 대시보드에 대한 적용 범위가 포함된 [Agentic AI 모니터링](https://experienceleague.adobe.com/ko/docs/experience-cloud-ai/experience-cloud-ai/overview/monitoring)을 게시했습니다.
+* 개요, 사용자, 피드백 및 AI 크레딧 보기, 대화 재생 및 거버넌스 사용자를 위한 권한을 포함하여 라이선스 사용 및 Agentic AI 모니터링 대시보드에 대한 적용 범위가 포함된 [Agentic AI 모니터링](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/monitoring)을 게시했습니다.
 * Agentic AI 사용 모니터링을 위한 [2026년 6월 릴리스 정보](release-notes.md)가 추가되었습니다.
 
 ## 2026년 5월
@@ -60,20 +60,20 @@ CX Enterprise 중앙 인터페이스 안내서의 4월 및 5월 업데이트:
 
 * 가이드 전체에서 설명, 링크 텍스트 및 자동 태그 메타데이터를 포함하여 Experience Cloud에서 **CX Enterprise**(으)로 설명서를 브랜드화했습니다.
 * `https://experience.adobe.com/home`에 새로 고친 홈 페이지에 대한 [2026년 4월 릴리스 정보](release-notes.md)를 추가했습니다(UI 새로 고침, 다크 모드 및 접근성 개선).
-* CX Enterprise의 [Agentic AI를 업데이트했습니다](https://experienceleague.adobe.com/ko/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai): Adobe Marketing Agent for Microsoft 365 Copilot, 수정된 에이전트 기능 및 기존 앱 에이전트 테이블의 **상태 데이터/HIPAA 준비** 열.
+* CX Enterprise의 [Agentic AI를 업데이트했습니다](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai): Adobe Marketing Agent for Microsoft 365 Copilot, 수정된 에이전트 기능 및 기존 앱 에이전트 테이블의 **상태 데이터/HIPAA 준비** 열.
 * [지역 데이터 수집](../data-collection/rdc.md), [호스트 이름 전달의 유효성 검사](../data-collection/adobe-managed-cert.md) 및 [용어](terms.md)에 대한 부분 업데이트입니다.
 
 ## 2026년 3월
 
-[AI 작업 및 크레딧 사용량](https://experienceleague.adobe.com/ko/docs/experience-cloud-ai/experience-cloud-ai/overview/ai-credit-consumption)이 추가됨
+[AI 작업 및 크레딧 사용량](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/ai-credit-consumption)이 추가됨
 
 ## 2025년 11월
 
-CX Enterprise의 [Agentic AI에 대한 업데이트](https://experienceleague.adobe.com/ko/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai)
+CX Enterprise의 [Agentic AI에 대한 업데이트](https://experienceleague.adobe.com/en/docs/experience-cloud-ai/experience-cloud-ai/overview/agentic-ai)
 
 ## 2025년 10월
 
-관리자가 IP 주소로 Adobe 제품에 대한 액세스를 제한하는 경우 오류 메시지에 대한 메모와 함께 [조직 확인](../experience-cloud.md)을 업데이트했습니다.
+관리자가 IP 주소로 Adobe 제품에 대한 액세스를 제한하는 경우 오류 메시지에 대한 메모와 함께 [조직 확인](../home.md)을 업데이트했습니다.
 
 ## 2025년 8월
 
@@ -130,7 +130,7 @@ Adobe 지원팀이 Adobe 클라우드 환경에 액세스하여 문제를 해결
 
 ## 2021년 8월 24일
 
-업데이트된 [중앙 구성 요소](../experience-cloud.md) 페이지(이 지침의 랜딩 페이지). 추가 브라우저 및 언어 지원, 조직에 대한 업데이트, 로그인 및 도메인에 대한 추가 정보.
+업데이트된 [중앙 구성 요소](../home.md) 페이지(이 지침의 랜딩 페이지). 추가 브라우저 및 언어 지원, 조직에 대한 업데이트, 로그인 및 도메인에 대한 추가 정보.
 
 ## 2021년 8월 6일
 
@@ -142,7 +142,7 @@ Adobe 지원팀이 Adobe 클라우드 환경에 액세스하여 문제를 해결
 
 ## 2021년 6월 1일
 
-CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 새로운 도움말로 [랜딩 페이지](../experience-cloud.md)를 업데이트했습니다.
+CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 새로운 도움말로 [랜딩 페이지](../home.md)를 업데이트했습니다.
 
 ## 2020년 8월 19일
 
@@ -197,7 +197,7 @@ CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 �
 
 ## 2016년 2월 11일
 
-[CX Enterprise Assets](../services/assets/experience-cloud-assets.md)을(를) 추가했습니다.
+[CX Enterprise Assets](../services/assets/overview-assets.md)을(를) 추가했습니다.
 
 ## 2015년 1월 15일
 

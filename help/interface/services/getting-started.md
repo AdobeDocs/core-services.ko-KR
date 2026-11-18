@@ -1,5 +1,5 @@
 ---
-description: 교차 애플리케이션 서비스를 위한 Adobe Analytics 및 Adobe Target 애플리케이션을 현대화합니다. CX Enterprise 서비스를 사용하는 방법을 알아봅니다.
+description: 교차 애플리케이션 서비스를 위한 Adobe Analytics 및 Adobe Target 애플리케이션을 현대화합니다. CX Enterprise People 서비스를 사용하는 방법을 알아봅니다.
 solution: CX Enterprise
 title: CX Enterprise 시작
 index: true
@@ -22,14 +22,16 @@ subfeature_v2:
     internal-label: Support
   - id: bdea9bc8-5600-45db-b85e-d74bb59dfcff
     internal-label: Organizations
-  - id: d27b1945-f442-4607-91bd-537a0b16e687
-    internal-label: Assets
   - id: eb7e29b9-c5e9-4ed0-8e4b-6465dabb3cb1
     internal-label: Admin tools
   - id: ecb4a972-6786-444c-a014-abc528b9407a
     internal-label: Customer attributes
   - id: fef08361-6ac5-460c-93fe-d063e40b6a49
     internal-label: Getting started
+  - id: e8b6b7ca-4f3c-4275-9b65-e43912bf78bf
+    internal-label: People Audience Library
+  - id: fe560ac6-1b84-42b7-9eee-bb033a8850d6
+    internal-label: People Customer Attributes
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -51,16 +53,16 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 26b7f77165cfe16db6bc816f83ba6bfdf9c925d4
+source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
 workflow-type: tm+mt
-source-wordcount: '2082'
-ht-degree: 41%
+source-wordcount: '2055'
+ht-degree: 39%
 ---
-# CX Enterprise 시작
+# 인물 서비스 사용 시작
 
-최근에 [Experience Platform 태그](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/home)를 사용하여 CX Enterprise을 구현한 경우 [고객 특성](../services/overview.md) 및 CX Enterprise [대상](../services/audiences/overview.md)에 대해 이미 설정되어 있습니다. [Admin Console](../administration/admin-console.md)에서 사용자와 제품을 관리할 수도 있습니다.
+최근에 [Experience Platform 태그](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/home)를 사용하여 CX Enterprise을 구현한 경우 [고객 특성](../services/customer-attributes/attributes.md) 및 CX Enterprise [대상](../services/audiences/overview.md)에 대해 이미 설정되어 있습니다. [Admin Console](../administration/admin-console.md)에서 사용자와 제품을 관리할 수도 있습니다.
 
-기존 고객은 애플리케이션 구현을 현대화하고 CX Enterprise을 구현할 수 있습니다. 이렇게 하면 Adobe Analytics, Audience Manager 및 Adobe Target에서 고객 속성 및 대상 기능을 사용할 수 있습니다.
+기존 고객은 애플리케이션 구현을 현대화하고 CX Enterprise을 구현할 수 있습니다. 이렇게 하면 Adobe Analytics, Audience Manager 및 Adobe Target에서 [!UICONTROL 고객 특성] 및 [!UICONTROL 대상] 기능을 사용할 수 있습니다.
 
 ## 관리자로 로그인 {#admin-sign-in}
 
@@ -74,7 +76,7 @@ ht-degree: 41%
 
 이러한 그룹을 CX Enterprise 엔터프라이즈 그룹에 매핑하면 해당 사용자가 해당 애플리케이션 계정 자격 증명을 해당 Adobe ID에 수동으로 링크해야 합니다.
 
-[CX Enterprise에서 계정 연결](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations)을 참조하세요.
+[CX Enterprise에서 계정 연결](../administration/organizations.md)을 참조하세요.
 
 >[!NOTE]
 >
@@ -112,9 +114,9 @@ CX Enterprise 사용을 위한 [!DNL Analytics] 및 [!DNL Adobe Target] 요구 �
 
 방문자 ID 서비스 에서는 교차 애플리케이션 통합을 위한 공통 ID를 제공하고 [!DNL Customer Attributes]을(를) 통해 업로드된 CRM 데이터를 기반으로 도메인 간 방문자 식별 및 장치/브라우저 간 타깃팅 및 개인화를 위한 경로를 제공합니다.
 
-CX Enterprise 핵심 서비스를 사용하는 가장 간단한 방법은 방문자 ID 서비스를 구현하는 [[!UICONTROL Experience Cloud ID 서비스] 태그 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=ko)을 통해 Analytics 및 Adobe Target에 대해 자동으로 활성화하는 것입니다.
+CX Enterprise 핵심 서비스를 사용하는 가장 간단한 방법은 방문자 ID 서비스를 구현하는 [[!UICONTROL Experience Cloud ID 서비스] 태그 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html)을 통해 Analytics 및 Adobe Target에 대해 자동으로 활성화하는 것입니다.
 
-전체 방문자 ID 서비스 도움말은 [방문자 ID 서비스 개요](https://experienceleague.adobe.com/docs/id-service/using/intro/overview.html?lang=ko#intro)를 참조하십시오.
+전체 방문자 ID 서비스 도움말은 [방문자 ID 서비스 개요](https://experienceleague.adobe.com/docs/id-service/using/intro/overview.html#intro)를 참조하십시오.
 
 
 **[!UICONTROL Experience Platform 태그]를 사용하지 않습니까?**
@@ -123,12 +125,12 @@ CX Enterprise 핵심 서비스를 사용하는 가장 간단한 방법은 방문
 
 | 작업 | 설명 |
 | --- | --- |
-| [Analytics에 대한 방문자 ID 서비스(`VisitorAPI.js`) 구현](https://experienceleague.adobe.com/ko/docs/analytics/implementation/id/overview) | [고객 ID](https://experienceleague.adobe.com/ko/docs/id-service/using/reference/authenticated-state)를 추가적으로 설정하는 것도 좋습니다. 이러한 ID는 각 방문자와 연결되며 CX Enterprise의 현재 및 향후 기능을 활성화합니다. |
-| 기존 `s_code` 를 버전 H.27.3 이상으로 업데이트하거나 기존 `AppMeasurement.js` 를 버전 1.4 이상으로 업데이트합니다. | 이러한 파일은 Analytics 관리 도구의 [코드 관리자](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/code-manager-admin.html?lang=ko)에서 다운로드할 수 있습니다. (`AppMeasurement.js`에 대한 자세한 내용이 필요한 경우 [JavaScript 구현](https://experienceleague.adobe.com/ko/docs/analytics/implementation/js/overview#js) 안내서를 사용할 수 있습니다.) |
+| [Analytics에 대한 방문자 ID 서비스(`VisitorAPI.js`) 구현](https://experienceleague.adobe.com/en/docs/analytics/implementation/id/overview) | [고객 ID](https://experienceleague.adobe.com/en/docs/id-service/using/reference/authenticated-state)를 추가적으로 설정하는 것도 좋습니다. 이러한 ID는 각 방문자와 연결되며 CX Enterprise의 현재 및 향후 기능을 활성화합니다. |
+| 기존 `s_code` 를 버전 H.27.3 이상으로 업데이트하거나 기존 `AppMeasurement.js` 를 버전 1.4 이상으로 업데이트합니다. | 이러한 파일은 Analytics 관리 도구의 [코드 관리자](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/code-manager-admin.html)에서 다운로드할 수 있습니다. (`AppMeasurement.js`에 대한 자세한 내용이 필요한 경우 [JavaScript 구현](https://experienceleague.adobe.com/en/docs/analytics/implementation/js/overview#js) 안내서를 사용할 수 있습니다.) |
 
 ### Analytics 및 Adobe Target - 고객 ID 동기화 {#sync-ids}
 
-방문자 ID 서비스 설정의 일부로, Analytics 및 [!DNL Target]에 대해 [고객 ID](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=ko)를 CX Enterprise과 동기화하는 것이 좋습니다.
+방문자 ID 서비스 설정의 일부로, Analytics 및 [!DNL Target]에 대해 [고객 ID](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html)를 CX Enterprise과 동기화하는 것이 좋습니다.
 
 Adobe Target에서 `mbox3rdpartyid`는 고객 ID를 가져와 [!DNL Target]으로 보내야 합니다. ([!DNL Target]에서 [고객 속성 사용](https://experienceleague.adobe.com/docs/target/using/audiences/visitor-profiles/working-with-customer-attributes.html?lang=ko-KR) 을 참조하십시오.)
 
@@ -141,13 +143,13 @@ Adobe Target에서 `mbox3rdpartyid`는 고객 ID를 가져와 [!DNL Target]으�
 
 고객 ID는 고객 ID가 알려지는 모든 [!DNL Analytics] 서버 호출에서 설정되어야 합니다.
 
-#### Analytics: Data Warehouse 채우기 방법으로 고객 ID 동기화
+#### [!DNL Analytics]: 고객 ID를 Data Warehouse 채우기 메서드와 동기화
 
 고객 속성을 처음 사용할 수 있게 되었을 때 일부 고객은 방문자 ID 서비스를 아직 구현하지 않았으며 고객 속성을 쉽게 활용할 수 없었습니다. 이 문제를 완화하기 위해 Adobe는 Adobe Analytics Data Warehouse를 사용하여 ID 동기화 채우기를 수행하는 수단을 마련했습니다. 이 기능을 Data Warehouse 채우기라고 합니다. 이제 Data Warehouse 채우기는 일반적으로 필요하지 않으므로 2022년 10월부터 이 기능을 더 이상 사용할 수 없습니다.
 
 ### Mobile SDK
 
-[Android](https://experienceleague.adobe.com/docs/mobile-services/android/overview.html?lang=ko-KR) 및 [iOS](https://experienceleague.adobe.com/docs/mobile-services/ios/overview.html?lang=ko-KR) 모바일 애플리케이션에서 추가 고객 ID를 설정하는 방법에 대한 구문 예는 *방문자 ID 서비스™1&rbrace; 섹션을 참조하십시오.*
+[Android](https://experienceleague.adobe.com/docs/mobile-services/android/overview.html?lang=ko-KR) 및 [iOS](https://experienceleague.adobe.com/docs/mobile-services/ios/overview.html?lang=ko-KR) 모바일 애플리케이션에서 추가 고객 ID를 설정하는 방법에 대한 구문 예는 *방문자 ID 서비스™1} 섹션을 참조하십시오.*
 
 ### 이전 데이터의 속성 활성화
 
@@ -159,13 +161,13 @@ Adobe Target에서 `mbox3rdpartyid`는 고객 ID를 가져와 [!DNL Target]으�
 
 자사 쿠키를 사용하는 경우 데이터 수집 CNAME 및 도메인 간 추적에 대한 자세한 내용은 [Adobe 관리 인증서 프로그램](/help/interface/data-collection/adobe-managed-cert.md)을 참조하세요.
 
-방문자 API를 비롯한 JavaScript 라이브러리를 업데이트하여 Analytics 구현을 현대화하는 것이 좋습니다. 이를 가장 간단하게 해내는 방법은 [Adobe Analytics 확장 기능](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/analytics/overview.html?lang=ko)을 Experience Platform 데이터 수집에 추가하는 것입니다.
+방문자 API를 비롯한 JavaScript 라이브러리를 업데이트하여 Analytics 구현을 현대화하는 것이 좋습니다. 이를 가장 간단하게 해내는 방법은 [Adobe Analytics 확장 기능](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/analytics/overview.html)을 Experience Platform 데이터 수집에 추가하는 것입니다.
 
 ## Adobe Target 구현 업데이트
 
-* 라이브러리 검색이 자동으로 수행되도록 [!UICONTROL Adobe Target] 태그에 [Experience Platform 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target-v2/overview.html?lang=ko)을 추가하는 것이 좋습니다. 태그를 사용하여 Adobe Target(및 기타 애플리케이션)용 방문자 ID 서비스를 구현하는 [[!UICONTROL Experience Cloud ID 서비스] 태그 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=ko)을 설정할 수도 있습니다. 이 태그 확장은 Adobe Target에서 People 서비스를 사용하기 위해 **필수**&#x200B;입니다.
-* [!UICONTROL Experience Platform] 태그를 사용하지 않는 경우 [mbox 라이브러리를 수동으로 업데이트](https://experienceleague.adobe.com/docs/target/using/implement-target/client-side/implement-target-for-client-side-web.html?lang=ko)하십시오.
-* [!DNL Adobe Target]에 대한 보고 소스로 Adobe Analytics를 사용하기 위한 액세스 권한을 요청하십시오. [!DNL Target] 및 [!DNL Analytics] 데이터가 처리 중에 동일한 서버 호출에 결합되므로 방문자가 두 애플리케이션 간에 연결됩니다. [Analytics for Target 구현](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t.html?lang=ko)을 참조하십시오.
+* 라이브러리 검색이 자동으로 수행되도록 [!UICONTROL Adobe Target] 태그에 [Experience Platform 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target-v2/overview.html)을 추가하는 것이 좋습니다. 태그를 사용하여 Adobe Target(및 기타 애플리케이션)용 방문자 ID 서비스를 구현하는 [[!UICONTROL Experience Cloud ID 서비스] 태그 확장](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html)을 설정할 수도 있습니다. 이 태그 확장은 Adobe Target에서 People 서비스를 사용하기 위해 **필수**&#x200B;입니다.
+* [!UICONTROL Experience Platform] 태그를 사용하지 않는 경우 [mbox 라이브러리를 수동으로 업데이트](https://experienceleague.adobe.com/docs/target/using/implement-target/client-side/implement-target-for-client-side-web.html)하십시오.
+* [!DNL Adobe Target]에 대한 보고 소스로 Adobe Analytics를 사용하기 위한 액세스 권한을 요청하십시오. [!DNL Target] 및 [!DNL Analytics] 데이터가 처리 중에 동일한 서버 호출에 결합되므로 방문자가 두 애플리케이션 간에 연결됩니다. [Analytics for Target 구현](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t.html)을 참조하십시오.
 
   >[!IMPORTANT]
   >
@@ -192,7 +194,7 @@ mbox 요청의 ECID:
 
 mbox 요청의 ![ECID](../assets/mbox_request.png)
 
-### 유예 기간이란 무엇입니까?
+### 유예 기간은 무엇입니까?
 
 방문자 ID 서비스를 배포하면 새 방문자는 더 이상 Analytics ID(`aid`)를 받지 않습니다. 사이트의 섹션이 방문자 ID 서비스를 아직 구현하지 않은 경우 방문자가 이러한 섹션으로 이동하면 ECID(`mid`)가 인식되지 않으며 방문자에게 이전 Analytics ID(`aid`)가 지정됩니다. 이 설정으로 인해 중복 방문 및 잘못된 속성을 포함한 잠재적 문제가 발생할 수 있습니다.
 
@@ -206,7 +208,7 @@ Admin Console을 실행 중이면 사용자 및 제품 프로필을 관리할 �
 
 ![Admin Console 액세스](../assets/menu-administration-shell.png)
 
-### 고객 속성
+### 고객 속성 그룹
 
 [!DNL Customer Attributes] 그룹에 추가된 사용자의 경우 CX Enterprise 왼쪽에 [!DNL Customer Attributes] 메뉴 항목이 표시됩니다.
 
@@ -214,17 +216,17 @@ Admin Console을 실행 중이면 사용자 및 제품 프로필을 관리할 �
 
 다음 기능을 활용할 수 있습니다.
 
-### [!UICONTROL 고객 속성]
+### [!UICONTROL 사용자] > [!UICONTROL 고객 특성]
 
 CRM(고객 관계 관리) 데이터베이스에서 엔터프라이즈 고객 데이터를 캡처하는 경우, 이 데이터를 CX Enterprise의 고객 속성 데이터 소스에 업로드할 수 있습니다. 업로드한 후에는 [!DNL Adobe Analytics] 및 [!DNL Adobe Target]의 데이터를 사용합니다.
 
-자세한 내용은 [고객 특성](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/customer-attributes/attributes)을 참조하세요.
+자세한 내용은 [고객 특성](../services/customer-attributes/attributes.md)을 참조하세요.
 
 ### [!UICONTROL 사용자] > [!UICONTROL 대상 라이브러리]
 
 CX Enterprise [!UICONTROL 대상]은(는) 대상을 만들고, 기존 대상을 결합하여 복합 대상을 만들고, 모든 공유 대상을 볼 수 있는 인터페이스입니다.
 
-자세한 내용은 [대상](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/overview)을 참조하세요.
+자세한 내용은 [대상](../services/audiences/overview.md)을 참조하세요.
 
 ## 데이터 저장 및 개인정보 공개
 
