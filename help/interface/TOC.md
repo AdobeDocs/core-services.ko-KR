@@ -5,14 +5,16 @@ breadcrumb-title: CX Enterprise 인터페이스 및 관리
 title: CX Enterprise 인터페이스 및 관리 안내서
 description: CX Enterprise 인터페이스 및 관리에 대해 알아봅니다. AI, 관리, 공유 서비스, 데이터 수집, 쿠키, 릴리스 정보 및 FAQ에 대한 항목을 찾아봅니다.
 index: true
-source-git-commit: a714343bc3e17145e51fd99f64690e7d69ab4d9d
+source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
 workflow-type: tm+mt
-source-wordcount: '207'
-ht-degree: 57%
+source-wordcount: '218'
+ht-degree: 55%
 ---
 # CX Enterprise 인터페이스 및 관리 {#interface}
 
-+ [CX Enterprise 인터페이스 및 관리](/help/interface/experience-cloud.md)
++ [CX Enterprise 인터페이스 및 관리](/help/interface/home.md)
++ 시작하기 {#get-started}
+  + [CX Enterprise 사용 시작하기](/help/interface/get-started-using-cxe.md)
 + 관리 {#administration}
   + [계정 환경 설정 및 알림](/help/interface/features/account-preferences.md)
   + [브라우저 및 언어 지원](/help/interface/browser-language.md)
@@ -22,16 +24,16 @@ ht-degree: 57%
   + [통합](/help/interface/administration/integrations.md)
   + [통합 검색](/help/interface/features/search.md)
   + [개인화된 학습 환경 설정](/help/interface/features/personalized-learning.md)
-+ 인터페이스 서비스 {#services}
-  + [인터페이스 개요](/help/interface/services/overview.md)
++ 자산 {#assets}
+  + [Assets 개요](/help/interface/services/assets/overview-assets.md)
+  + [Creative Cloud 사용자 관리](/help/interface/services/assets/manage-cc-users.md)
+  + [에셋 폴더 공유](/help/interface/services/assets/share.md)
+  + [공유 폴더에 자산 업로드](/help/interface/services/assets/upload.md)
+  + [공유를 위한 자산 파일 요구 사항](/help/interface/services/assets/file-reqs.md)
+  + [공유 폴더 비헤이비어](/help/interface/services/assets/behavior.md)
++ 사용자 {#services}
+  + [공유 기능 기본 정보](/help/interface/services/overview.md)
   + [시작하기](/help/interface/services/getting-started.md)
-  + 자산 {#assets}
-    + [Assets 개요](/help/interface/services/assets/experience-cloud-assets.md)
-    + [Creative Cloud 사용자 관리](/help/interface/services/assets/manage-cc-users.md)
-    + [에셋 폴더 공유](/help/interface/services/assets/share.md)
-    + [공유 폴더에 자산 업로드](/help/interface/services/assets/upload.md)
-    + [공유를 위한 자산 파일 요구 사항](/help/interface/services/assets/file-reqs.md)
-    + [공유 폴더 비헤이비어](/help/interface/services/assets/behavior.md)
   + 대상자 라이브러리 {#audiences}
     + [대상자 개요](/help/interface/services/audiences/overview.md)
     + [대상자 만들기](/help/interface/services/audiences/create.md)
