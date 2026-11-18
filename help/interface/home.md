@@ -38,12 +38,12 @@ CX Enterprise은 고객 경험 라이프사이클의 모든 단계에 애플리�
 | 기능 | 수행 가능한 작업 |
 | --- | --- |
 | AI 에이전트로 작업 오케스트레이션 | 설정한 보호 기능 내에서 작동하는 에이전트를 통해 고객 경험 및 마케팅 워크플로우를 자동화하려면 [Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/ko/docs/cx-enterprise-ai/experience-cloud-ai/coworker/overview)을(를) 사용하십시오. |
-| 실시간으로 고객 참여 | [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html) 및 [Adobe Journey Optimizer](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/get-started/get-started)을(를) 사용하여 고객 데이터를 통합하고 개인화된 여정을 오케스트레이션하며 [Adobe Target](https://experienceleague.adobe.com/docs/target.html)을(를) 사용하여 경험을 테스트하고 개인화합니다. |
-| 규모에 맞게 컨텐츠 제작 및 관리 | [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/get-started), [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html) 및 [Adobe Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/basics/home/home)을(를) 사용하여 콘텐츠를 계획, 제작 및 관리합니다. |
+| 실시간으로 고객 참여 | [Adobe Real-Time CDP](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=ko) 및 [Adobe Journey Optimizer](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/get-started/get-started)을(를) 사용하여 고객 데이터를 통합하고 개인화된 여정을 오케스트레이션하며 [Adobe Target](https://experienceleague.adobe.com/docs/target.html?lang=ko)을(를) 사용하여 경험을 테스트하고 개인화합니다. |
+| 규모에 맞게 컨텐츠 제작 및 관리 | [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/get-started), [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=ko) 및 [Adobe Workfront](https://experienceleague.adobe.com/ko/docs/workfront/using/basics/home/home)을(를) 사용하여 콘텐츠를 계획, 제작 및 관리합니다. |
 | 측정 및 최적화 | [Adobe Analytics](https://experienceleague.adobe.com/docs/analytics.html?lang=ko)을(를) 사용하여 응용 프로그램 간 경험 데이터를 분석합니다. |
-| 온라인 판매 | [Adobe Commerce](https://experienceleague.adobe.com/docs/commerce.html)와(과) 함께 디지털 상거래를 실행하십시오. |
-| 브랜드 가시성 보호 및 확장 | AI 기반 검색 및 [Adobe Brand Visibility](https://experienceleague.adobe.com/en/docs/brand-visibility/using/essentials/overview)과의 대화에서 브랜드가 어떻게 표시되는지 모니터링하고 개선합니다. |
-| 데이터 및 거버넌스 관리 | [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform.html)에서 응용 프로그램 간 데이터를 수집, 관리 및 활성화합니다. |
+| 온라인 판매 | [Adobe Commerce](https://experienceleague.adobe.com/docs/commerce.html?lang=ko)와(과) 함께 디지털 상거래를 실행하십시오. |
+| 브랜드 가시성 보호 및 확장 | AI 기반 검색 및 [Adobe Brand Visibility](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/essentials/overview)과의 대화에서 브랜드가 어떻게 표시되는지 모니터링하고 개선합니다. |
+| 데이터 및 거버넌스 관리 | [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform.html?lang=ko)에서 응용 프로그램 간 데이터를 수집, 관리 및 활성화합니다. |
 
 {style="table-layout:auto"}
 
