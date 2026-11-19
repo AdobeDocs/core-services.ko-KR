@@ -34,7 +34,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 26b7f77165cfe16db6bc816f83ba6bfdf9c925d4
+source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
 workflow-type: tm+mt
 source-wordcount: '686'
 ht-degree: 5%
@@ -61,7 +61,7 @@ TQID: https://experienceleague.adobe.com/6wm7HcuAbaV1iV3AgN55dY5WR%2D%2D%2DBnMM7
 | **고객 속성** | 사용자 서비스를 통해 Analytics, Target 및 관련 워크플로우에서 사용하기 위해 업로드하고 매핑하는 CRM 또는 엔터프라이즈 특성입니다. [고객 특성](../services/customer-attributes/attributes.md) 항목을 참조하십시오. | 제품 경계를 확인하지 않고 **Audience Manager 특성**&#x200B;만 또는 모든 **Real-Time CDP** 프로필 필드와 동일시하지 마십시오. |
 | **대상자 라이브러리** | 통합 애플리케이션 간에 대상을 구성하고 공유하기 위한 CX Enterprise UI. | **Audience Manager** 및 **Target**&#x200B;에서도 &quot;대상&quot;을 사용하지만 제품별로 세분화 규칙과 대상이 다릅니다. |
 | **세그먼트**(Analytics) | Adobe Analytics에서 빌드하고, 지원되는 경우 공유 대상을 향해 게시할 수 있는 규칙 기반 대상 정의입니다. | **Audience Manager**&#x200B;에서 세그먼트는 **트레이트**&#x200B;를 결합합니다. 명명은 겹치지만 구현은 동일하지 않습니다. **Target**&#x200B;에서 &quot;대상&quot;이 많은 위치에서 이전 &quot;세그먼트&quot; 레이블을 대체했습니다. |
-| **Assets(Experience Cloud Assets)** | CX Enterprise 마케팅 워크플로우와 승인된 **Creative Cloud** 사용자 간의 공동 작업을 위한 공유 폴더 및 파일입니다. [Assets 개요](../services/assets/experience-cloud-assets.md)를 참조하세요. | **Creative Cloud**&#x200B;에서 &quot;에셋&quot;은 일반적으로 디자인 파일(PSD, AI, INDD)을 의미합니다. 같은 단어, 다른 공유 및 거버넌스 모델. |
+| **Assets(Experience Cloud Assets)** | CX Enterprise 마케팅 워크플로우와 승인된 **Creative Cloud** 사용자 간의 공동 작업을 위한 공유 폴더 및 파일입니다. [Assets 개요](../services/assets/overview-assets.md)를 참조하세요. | **Creative Cloud**&#x200B;에서 &quot;에셋&quot;은 일반적으로 디자인 파일(PSD, AI, INDD)을 의미합니다. 같은 단어, 다른 공유 및 거버넌스 모델. |
 
 {style="table-layout:auto"}
 

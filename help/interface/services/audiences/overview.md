@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 26b7f77165cfe16db6bc816f83ba6bfdf9c925d4
+source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
 workflow-type: tm+mt
-source-wordcount: '761'
-ht-degree: 41%
+source-wordcount: '741'
+ht-degree: 42%
 ---
 # CX Enterprise 대상
 
@@ -87,10 +87,10 @@ ht-degree: 41%
 
 | 요소 | 설명 |
 | --- | --- |
-| 신규 | [대상자 만들기](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/create). |
+| 신규 | [대상자 만들기](create.md). |
 | 제목 및 설명 | 대상자를 식별하고 설명하는 열 머리글입니다. |
 | 작성자 | 대상자 세그먼트를 만든 사용자입니다. |
-| 소스 | 대상자가 만들어진 위치를 식별합니다.<ul><li>**Analytics:** Adobe Analytics에서 만든 후 CX Enterprise에 게시한 세그먼트입니다.</li><li>**CX Enterprise:** 새 대상 [CX Enterprise 대상에서 생성됨](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/create).</li><li>**Audience Manager:** Audience Manager에서 만든 대상은 CX Enterprise 대상에 자동으로 표시됩니다.</li></ul> |
+| 소스 | 대상자가 만들어진 위치를 식별합니다.<ul><li>**Analytics:** Adobe Analytics에서 만든 후 CX Enterprise에 게시한 세그먼트입니다.</li><li>**CX Enterprise:** 새 대상 [CX Enterprise 대상에서 생성됨](create.md).</li><li>**Audience Manager:** Audience Manager에서 만든 대상은 CX Enterprise 대상에 자동으로 표시됩니다.</li></ul> |
 | 현재 크기 | 현재 대상자 크기입니다. |
 | 활성 | 세그먼트의 활성 상태입니다. |
 

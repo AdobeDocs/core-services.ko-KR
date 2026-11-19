@@ -1,5 +1,5 @@
 ---
-description: 교차 애플리케이션 서비스를 위한 Adobe Analytics 및 Adobe Target 애플리케이션을 현대화합니다. CX Enterprise 서비스를 사용하는 방법을 알아봅니다.
+description: 교차 애플리케이션 서비스를 위한 Adobe Analytics 및 Adobe Target 애플리케이션을 현대화합니다. CX Enterprise People 서비스를 사용하는 방법을 알아봅니다.
 solution: CX Enterprise
 title: CX Enterprise 시작
 index: true
@@ -22,14 +22,16 @@ subfeature_v2:
     internal-label: Support
   - id: bdea9bc8-5600-45db-b85e-d74bb59dfcff
     internal-label: Organizations
-  - id: d27b1945-f442-4607-91bd-537a0b16e687
-    internal-label: Assets
   - id: eb7e29b9-c5e9-4ed0-8e4b-6465dabb3cb1
     internal-label: Admin tools
   - id: ecb4a972-6786-444c-a014-abc528b9407a
     internal-label: Customer attributes
   - id: fef08361-6ac5-460c-93fe-d063e40b6a49
     internal-label: Getting started
+  - id: e8b6b7ca-4f3c-4275-9b65-e43912bf78bf
+    internal-label: People Audience Library
+  - id: fe560ac6-1b84-42b7-9eee-bb033a8850d6
+    internal-label: People Customer Attributes
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -51,16 +53,16 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 26b7f77165cfe16db6bc816f83ba6bfdf9c925d4
+source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
 workflow-type: tm+mt
-source-wordcount: '2082'
-ht-degree: 41%
+source-wordcount: '2055'
+ht-degree: 39%
 ---
-# CX Enterprise 시작
+# 인물 서비스 사용 시작
 
-최근에 [Experience Platform 태그](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/home)를 사용하여 CX Enterprise을 구현한 경우 [고객 특성](../services/overview.md) 및 CX Enterprise [대상](../services/audiences/overview.md)에 대해 이미 설정되어 있습니다. [Admin Console](../administration/admin-console.md)에서 사용자와 제품을 관리할 수도 있습니다.
+최근에 [Experience Platform 태그](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/home)를 사용하여 CX Enterprise을 구현한 경우 [고객 특성](../services/customer-attributes/attributes.md) 및 CX Enterprise [대상](../services/audiences/overview.md)에 대해 이미 설정되어 있습니다. [Admin Console](../administration/admin-console.md)에서 사용자와 제품을 관리할 수도 있습니다.
 
-기존 고객은 애플리케이션 구현을 현대화하고 CX Enterprise을 구현할 수 있습니다. 이렇게 하면 Adobe Analytics, Audience Manager 및 Adobe Target에서 고객 속성 및 대상 기능을 사용할 수 있습니다.
+기존 고객은 애플리케이션 구현을 현대화하고 CX Enterprise을 구현할 수 있습니다. 이렇게 하면 Adobe Analytics, Audience Manager 및 Adobe Target에서 [!UICONTROL 고객 특성] 및 [!UICONTROL 대상] 기능을 사용할 수 있습니다.
 
 ## 관리자로 로그인 {#admin-sign-in}
 
@@ -74,7 +76,7 @@ ht-degree: 41%
 
 이러한 그룹을 CX Enterprise 엔터프라이즈 그룹에 매핑하면 해당 사용자가 해당 애플리케이션 계정 자격 증명을 해당 Adobe ID에 수동으로 링크해야 합니다.
 
-[CX Enterprise에서 계정 연결](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations)을 참조하세요.
+[CX Enterprise에서 계정 연결](../administration/organizations.md)을 참조하세요.
 
 >[!NOTE]
 >
@@ -141,7 +143,7 @@ Adobe Target에서 `mbox3rdpartyid`는 고객 ID를 가져와 [!DNL Target]으�
 
 고객 ID는 고객 ID가 알려지는 모든 [!DNL Analytics] 서버 호출에서 설정되어야 합니다.
 
-#### Analytics: Data Warehouse 채우기 방법으로 고객 ID 동기화
+#### [!DNL Analytics]: 고객 ID를 Data Warehouse 채우기 메서드와 동기화
 
 고객 속성을 처음 사용할 수 있게 되었을 때 일부 고객은 방문자 ID 서비스를 아직 구현하지 않았으며 고객 속성을 쉽게 활용할 수 없었습니다. 이 문제를 완화하기 위해 Adobe는 Adobe Analytics Data Warehouse를 사용하여 ID 동기화 채우기를 수행하는 수단을 마련했습니다. 이 기능을 Data Warehouse 채우기라고 합니다. 이제 Data Warehouse 채우기는 일반적으로 필요하지 않으므로 2022년 10월부터 이 기능을 더 이상 사용할 수 없습니다.
 
@@ -192,7 +194,7 @@ mbox 요청의 ECID:
 
 mbox 요청의 ![ECID](../assets/mbox_request.png)
 
-### 유예 기간이란 무엇입니까?
+### 유예 기간은 무엇입니까?
 
 방문자 ID 서비스를 배포하면 새 방문자는 더 이상 Analytics ID(`aid`)를 받지 않습니다. 사이트의 섹션이 방문자 ID 서비스를 아직 구현하지 않은 경우 방문자가 이러한 섹션으로 이동하면 ECID(`mid`)가 인식되지 않으며 방문자에게 이전 Analytics ID(`aid`)가 지정됩니다. 이 설정으로 인해 중복 방문 및 잘못된 속성을 포함한 잠재적 문제가 발생할 수 있습니다.
 
@@ -206,7 +208,7 @@ Admin Console을 실행 중이면 사용자 및 제품 프로필을 관리할 �
 
 ![Admin Console 액세스](../assets/menu-administration-shell.png)
 
-### 고객 속성
+### 고객 속성 그룹
 
 [!DNL Customer Attributes] 그룹에 추가된 사용자의 경우 CX Enterprise 왼쪽에 [!DNL Customer Attributes] 메뉴 항목이 표시됩니다.
 
@@ -214,17 +216,17 @@ Admin Console을 실행 중이면 사용자 및 제품 프로필을 관리할 �
 
 다음 기능을 활용할 수 있습니다.
 
-### [!UICONTROL 고객 속성]
+### [!UICONTROL 사용자] > [!UICONTROL 고객 특성]
 
 CRM(고객 관계 관리) 데이터베이스에서 엔터프라이즈 고객 데이터를 캡처하는 경우, 이 데이터를 CX Enterprise의 고객 속성 데이터 소스에 업로드할 수 있습니다. 업로드한 후에는 [!DNL Adobe Analytics] 및 [!DNL Adobe Target]의 데이터를 사용합니다.
 
-자세한 내용은 [고객 특성](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/customer-attributes/attributes)을 참조하세요.
+자세한 내용은 [고객 특성](../services/customer-attributes/attributes.md)을 참조하세요.
 
 ### [!UICONTROL 사용자] > [!UICONTROL 대상 라이브러리]
 
 CX Enterprise [!UICONTROL 대상]은(는) 대상을 만들고, 기존 대상을 결합하여 복합 대상을 만들고, 모든 공유 대상을 볼 수 있는 인터페이스입니다.
 
-자세한 내용은 [대상](https://experienceleague.adobe.com/ko/docs/core-services/interface/services/audiences/overview)을 참조하세요.
+자세한 내용은 [대상](../services/audiences/overview.md)을 참조하세요.
 
 ## 데이터 저장 및 개인정보 공개
 
