@@ -7,9 +7,6 @@ role: Admin
 level: Experienced
 exl-id: e26fb61f-4a7f-4c02-ba80-87a9c0edea86
 TQID: 'https://experienceleague.adobe.com/IQ-8ipGO1-xixiUEZwKDrELKd6rKYj71WEcZ63-trSU'
-product_v2:
-  - id: e1971122-7081-4556-9222-8a31bd71800c
-    internal-label: Experience Cloud Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -19,12 +16,12 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7afb612bf6f14b87a57b7236c226e3f6e9b15380
+source-git-commit: 647b663756d873e11aa27b6e9d6349a24d3bcbde
 workflow-type: tm+mt
 source-wordcount: '141'
 ht-degree: 63%
 ---
-# 공유 폴더에 자산 업로드
+# 공유 폴더에 에셋 업로드
 
 Creative Cloud 데스크탑 또는 Creative Cloud 브라우저를 통해 에셋을 업로드할 수 있습니다.
 
