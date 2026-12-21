@@ -5,10 +5,10 @@ breadcrumb-title: CX Enterprise 인터페이스 및 관리
 title: CX Enterprise 인터페이스 및 관리 안내서
 description: CX Enterprise 인터페이스 및 관리에 대해 알아봅니다. AI, 관리, 공유 서비스, 데이터 수집, 쿠키, 릴리스 정보 및 FAQ에 대한 항목을 찾아봅니다.
 index: true
-source-git-commit: 8a12be4ae959319068585c1593d2ddfe24ffc0c3
+source-git-commit: fd34ce3c983478c3efe2358b6fc90b30574936ce
 workflow-type: tm+mt
-source-wordcount: '218'
-ht-degree: 55%
+source-wordcount: '214'
+ht-degree: 59%
 ---
 # CX Enterprise 인터페이스 및 관리 {#interface}
 
@@ -19,7 +19,7 @@ ht-degree: 55%
   + [계정 환경 설정 및 알림](/help/interface/features/account-preferences.md)
   + [브라우저 및 언어 지원](/help/interface/browser-language.md)
   + [사용자 및 제품 관리](/help/interface/administration/admin-console.md)
-  + [관리 도구](/help/interface/administration/admin-tool-experience-cloud.md)
+  + [관리 도구](/help/interface/administration/admin-tool.md)
   + [조직 및 계정 연결](/help/interface/administration/organizations.md)
   + [통합](/help/interface/administration/integrations.md)
   + [통합 검색](/help/interface/features/search.md)
@@ -31,7 +31,7 @@ ht-degree: 55%
   + [공유 폴더에 자산 업로드](/help/interface/services/assets/upload.md)
   + [공유를 위한 자산 파일 요구 사항](/help/interface/services/assets/file-reqs.md)
   + [공유 폴더 비헤이비어](/help/interface/services/assets/behavior.md)
-+ 사용자 {#services}
++ 사용자들 {#services}
   + [공유 기능 기본 정보](/help/interface/services/overview.md)
   + [시작하기](/help/interface/services/getting-started.md)
   + 대상자 라이브러리 {#audiences}

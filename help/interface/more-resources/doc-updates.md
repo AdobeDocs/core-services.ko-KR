@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ecde38a8abc308acc666c6a0cb321c716921d2da
+source-git-commit: 9c7dcad8306e5407879e6cdb689a755728827e56
 workflow-type: tm+mt
 source-wordcount: '872'
 ht-degree: 35%
@@ -116,7 +116,7 @@ Adobe 지원팀이 Adobe 클라우드 환경에 액세스하여 문제를 해결
 ## 2021년 10월 28일
 
 | 기능 | 설명 |
-| ------- | ------- |
+| --- | --- |
 | 홈 페이지 | 환경 설정의 법적 고지 사항 및 언어 선택을 포함하여 CX Enterprise 홈 바닥글 정보가 사용자 프로필 카드로 이동되었습니다. |
 | AEP 대시보드 | [!DNL Helios Lite]은 Experience Platform 위젯 생성 워크플로 내에서 차트 권장 사항을 제공합니다. 데이터 선택(현재 단일 변수 데이터 선택)이 주어지면 helios는 해당 데이터 선택과 동반될 수 있는 적절한 시각화를 권장합니다. |
 | AEP 대시보드 | [!DNL Instory]은 차트에 대한 ML 기반 서면 내레이션 및 캡션을 제공합니다. 그래프로 표시된 데이터의 주요 변경 사항 및 인시던트를 호출하는 관련 글머리 기호로 AEP 대시보드 페이지의 차트를 장식합니다. |
@@ -124,7 +124,7 @@ Adobe 지원팀이 Adobe 클라우드 환경에 액세스하여 문제를 해결
 ## 2021년 10월 13일
 
 | 기능 | 설명 |
-| ------- | ------- |
+| --- | --- |
 | 통합 검색 | 통합 검색은 검색 인덱스에 오브젝트 유형을 계속 추가합니다. 이번 업데이트를 통해 글로벌 검색은 이제 Experience League 콘텐츠와 다음 Journey Optimizer 오브젝트 유형을 검색합니다. <ul><li>데이터 세트</li><li>대상</li><li>쿼리</li><li>스키마</li><li>세그먼트</li><li>소스</li><li>오퍼</li><li>구성 요소</li><li>메시지</li><li>여정</li></ul> |
 | 제품 사용 데이터 동의 | 초기 로그인 시 Adobe이 사용자에게 CX Enterprise 제품 사용 데이터를 기반으로 하는 튜토리얼, 안내서, 빠른 팁, 권장 사항, 학습 비디오 등과 같은 유용하고 개인 맞춤화된 콘텐츠를 제공할 수 있는 방법에 대한 환경 설정을 제출하라는 메시지가 표시됩니다. <https://experience.adobe.com/preferences>에서 이러한 데이터의 수집 및 사용에 대한 환경 설정 업데이트도 이 요청에 포함됩니다. |
 
@@ -146,7 +146,7 @@ CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 �
 
 ## 2020년 8월 19일
 
-정책 정보로 [CX Enterprise 사용자 세부 정보 보기(관리 도구)](../administration/admin-tool-experience-cloud.md)를 업데이트했습니다.
+정책 정보로 [CX Enterprise 사용자 세부 정보 보기(관리 도구)](../administration/admin-tool.md)를 업데이트했습니다.
 
 ## 2020년 5월 19일
 
@@ -165,7 +165,7 @@ CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 �
 
 ## 2020년 2월 20일
 
-[CX Enterprise 사용자 세부 정보 보기(관리 도구)](../administration/admin-tool-experience-cloud.md)를 추가했습니다.
+[CX Enterprise 사용자 세부 정보 보기(관리 도구)](../administration/admin-tool.md)를 추가했습니다.
 
 ## 업데이트 날짜: 2018년 9월 5일
 
@@ -210,4 +210,3 @@ CX Enterprise 액세스, 글로벌 검색, 환경 설정 및 알림에 대한 �
 ## 2014년 5월 22일
 
 [대상](../services/audiences/overview.md)에 대한 설명서를 추가했습니다.
-
