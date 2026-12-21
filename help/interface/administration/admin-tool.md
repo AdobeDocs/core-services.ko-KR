@@ -66,7 +66,7 @@ CX Enterprise에 대한 관리 액세스 권한이 있어야 합니다.
 | --- | --- |
 | [!UICONTROL 이름] | 사용자의 이름과 성입니다. 세부 정보를 보려면 사용자 이름을 선택하십시오. |
 | [!UICONTROL 이메일] | 사용자 계정과 연결된 이메일 주소. |
-| [!UICONTROL ID 유형] | 사용자 계정의 ID 유형입니다. 자세한 내용은 [Adobe Admin Console의 ID 유형](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)을 참조하세요. |
+| [!UICONTROL ID 유형] | 사용자 계정의 ID 유형입니다. 자세한 내용은 [Adobe Admin Console의 ID 유형](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/identity-types.html)을 참조하세요. |
 | [!UICONTROL 솔루션] | 사용자가 액세스할 수 있는 CX Enterprise 애플리케이션. |
 | [!UICONTROL 마지막 로그인] | 사용자가 CX Enterprise에 로그인한 가장 최근 시간 및 날짜입니다. |
 
@@ -100,7 +100,7 @@ CX Enterprise에 대한 관리 액세스 권한이 있어야 합니다.
 * 이름
 * 이메일
 * 사용자 이름. Federated ID 계정은 이메일 주소와 다른 사용자 이름을 사용할 수 있습니다.
-* [ID 유형](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html)
+* [ID 유형](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/identity-types.html)
 * 국가
 * 마지막 로그인
 
@@ -189,4 +189,4 @@ CX Enterprise에 대한 관리 액세스 권한이 있어야 합니다.
 
 ## 이 주제에 대한 추가 도움말 {#more-help}
 
-* [Adobe Admin Console에서 사용자 관리](https://helpx.adobe.com/business/enterprise/users/understand-user-management/user-management-overview.html)
+* [Adobe Admin Console에서 사용자 관리](https://helpx.adobe.com/kr/business/enterprise/users/understand-user-management/user-management-overview.html)

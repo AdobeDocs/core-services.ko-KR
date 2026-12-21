@@ -67,49 +67,49 @@ CX Enterprise 응용 프로그램에 대한 ID 및 제품 라이선스를 관리
 
 | 도움말 링크 | 설명 |
 | ------- | ------ |
-| [ID 및 SSO(Single Sign-On) 설정](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 설정]** <br> SSO(Single Sign-On)를 사용하거나 사용하지 않고 다른 ID 유형의 사용자 계정을 설정하는 방법에 대해 알아봅니다. Adobe 소프트웨어에 대한 SSO를 설정하고, SAML 설정을 구성하고, 가장 일반적인 질문과 오류를 살펴봅니다. |
-| [디렉터리 트러스트를 통해 조직 설정](https://helpx.adobe.com/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | 다른 조직에서 이미 요청한 도메인에 대해 사용자를 인증합니다. 조직을 찾고 전환하는 방법에 대한 자세한 내용은 [CX Enterprise의 조직](organizations.md)을 참조하세요. |
-| [인증 설정](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | Admin Console은 안전 및 보안을 보장하기 위해 여러 암호 보호 수준 및 정책을 지원합니다. 조직의 모든 사용자에게 적용할 암호 보호 수준을 지정할 수 있습니다. |
-| [개인 정보 및 보안 연락처](https://helpx.adobe.com/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | 조직 및 사용자의 데이터를 보호합니다. 소프트웨어 솔루션과 관련된 보안 사고가 발생하면 해당 규정 준수 담당자에게 알림이 전송됩니다. 기업은 데이터 보호, 무결성 및 기타 규정 준수 관련 업무를 담당하는 인력을 보유하고 있습니다. 따라서 보안 사고 발생 시 신속한 알림을 받을 수 있도록 이러한 담당자에 대한 연락처 정보가 매우 중요합니다. |
+| [ID 및 SSO(Single Sign-On) 설정](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/set-up-identity-with-sso.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 설정]** <br> SSO(Single Sign-On)를 사용하거나 사용하지 않고 다른 ID 유형의 사용자 계정을 설정하는 방법에 대해 알아봅니다. Adobe 소프트웨어에 대한 SSO를 설정하고, SAML 설정을 구성하고, 가장 일반적인 질문과 오류를 살펴봅니다. |
+| [디렉터리 트러스트를 통해 조직 설정](https://helpx.adobe.com/kr/business/enterprise/directories-domains-access/directory-trusting/directory-trusting-overview.html) | 다른 조직에서 이미 요청한 도메인에 대해 사용자를 인증합니다. 조직을 찾고 전환하는 방법에 대한 자세한 내용은 [CX Enterprise의 조직](organizations.md)을 참조하세요. |
+| [인증 설정](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/manage-authentication-settings.html) | Admin Console은 안전 및 보안을 보장하기 위해 여러 암호 보호 수준 및 정책을 지원합니다. 조직의 모든 사용자에게 적용할 암호 보호 수준을 지정할 수 있습니다. |
+| [개인 정보 및 보안 연락처](https://helpx.adobe.com/kr/business/enterprise/setup-onboarding/explore-adobe-admin-console/add-security-contacts.html) | 조직 및 사용자의 데이터를 보호합니다. 소프트웨어 솔루션과 관련된 보안 사고가 발생하면 해당 규정 준수 담당자에게 알림이 전송됩니다. 기업은 데이터 보호, 무결성 및 기타 규정 준수 관련 업무를 담당하는 인력을 보유하고 있습니다. 따라서 보안 사고 발생 시 신속한 알림을 받을 수 있도록 이러한 담당자에 대한 연락처 정보가 매우 중요합니다. |
 
 ### 사용자 관리 {#user-management}
 
 | 도움말 링크 | 설명 |
 | ------- | ------- |
-| [Adobe ID 재설정](https://helpx.adobe.com/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | 로그아웃한 다음 **[!UICONTROL 로그인 도움말 받기]** > **[!UICONTROL 암호 재설정]**&#x200B;을 클릭합니다. |
-| [여러 사용자 관리](https://helpx.adobe.com/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 사용자]** <br>Admin Console에 CSV 일괄 업로드를 통해 여러 사용자를 관리하는 방법에 대해 알아봅니다. |
-| [ID 유형](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/identity-types.html) | ID 유형을 사용하면 조직이 사용자의 계정 및 데이터를 다양한 수준으로 제어할 수 있습니다. 선택한 ID 모델은 조직이 자산을 저장하고 공유하는 방식에 영향을 줍니다. Federated ID 및 Enterprise ID 모델은 조직에서 만들고 관리하는 반면 Adobe ID는 개인이 만들고 관리합니다. |
-| [사용자 동기화 도구](https://helpx.adobe.com/business/enterprise/users/users-and-groups/user-sync.html)&#x200B;(UST) | Adobe 사용자 동기화 도구는 조직의 ID 관리 시스템(예: Active Directory)과 Adobe Admin Console 간의 사용자 데이터 동기화를 자동화하는 데 사용되는 데스크탑 애플리케이션입니다. 관리자는 이 도구를 사용하여 Adobe 제품 전반에 대한 사용자 프로비저닝, 업데이트 및 비활성화를 간소화할 수 있습니다. |
+| [Adobe ID 재설정](https://helpx.adobe.com/kr/account/individual/sign-in-and-security/security-and-recovery/cant-sign-in-to-adobe-account.html) | 로그아웃한 다음 **[!UICONTROL 로그인 도움말 받기]** > **[!UICONTROL 암호 재설정]**&#x200B;을 클릭합니다. |
+| [여러 사용자 관리](https://helpx.adobe.com/kr/business/enterprise/users/users-and-groups/bulk-upload-users.html) | **[!UICONTROL Admin Console]** > **[!UICONTROL 사용자]** <br>Admin Console에 CSV 일괄 업로드를 통해 여러 사용자를 관리하는 방법에 대해 알아봅니다. |
+| [ID 유형](https://helpx.adobe.com/kr/business/enterprise/identity-sso/set-up-identity/identity-types.html) | ID 유형을 사용하면 조직이 사용자의 계정 및 데이터를 다양한 수준으로 제어할 수 있습니다. 선택한 ID 모델은 조직이 자산을 저장하고 공유하는 방식에 영향을 줍니다. Federated ID 및 Enterprise ID 모델은 조직에서 만들고 관리하는 반면 Adobe ID는 개인이 만들고 관리합니다. |
+| [사용자 동기화 도구](https://helpx.adobe.com/kr/business/enterprise/users/users-and-groups/user-sync.html)&#x200B;(UST) | Adobe 사용자 동기화 도구는 조직의 ID 관리 시스템(예: Active Directory)과 Adobe Admin Console 간의 사용자 데이터 동기화를 자동화하는 데 사용되는 데스크탑 애플리케이션입니다. 관리자는 이 도구를 사용하여 Adobe 제품 전반에 대한 사용자 프로비저닝, 업데이트 및 비활성화를 간소화할 수 있습니다. |
 | [사용자 세부 정보 보기(관리 도구)](admin-tool.md) | [!UICONTROL 관리 도구]에서 모든 CX Enterprise 사용자 및 정책을 세부 정보와 함께 정렬 및 필터링 가능한 목록으로 봅니다. |
 
 ### 보고서 및 로그 {#reports-and-logs}
 
 | 도움말 링크 | 설명 |
 | ------- | ------- |
-| [감사 로그](https://helpx.adobe.com/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL 인사이트]** > **[!UICONTROL 로그]** > **[!UICONTROL 감사 로그]** <br> Admin Console에서 변경한 모든 내용을 추적합니다. |
+| [감사 로그](https://helpx.adobe.com/kr/business/enterprise/reports-logs/audit-logs.html) | **[!UICONTROL 인사이트]** > **[!UICONTROL 로그]** > **[!UICONTROL 감사 로그]** <br> Admin Console에서 변경한 모든 내용을 추적합니다. |
 
 ## 애플리케이션별 리소스 {#application-specific-resources}
 
 이러한 링크는 특정 CX Enterprise 애플리케이션에 대한 관리 정보를 찾는 데 도움이 됩니다.
 
-* [Analytics](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-console/home)
+* [Analytics](https://experienceleague.adobe.com/ko/docs/analytics/admin/admin-console/home)
 * [Customer Journey Analytics](https://experienceleague.adobe.com/ko/docs/analytics-platform/using/technotes/access-control)
-* [Audience Manager](https://experienceleague.adobe.com/en/docs/audience-manager/user-guide/features/administration/admin-console-migration)
+* [Audience Manager](https://experienceleague.adobe.com/ko/docs/audience-manager/user-guide/features/administration/admin-console-migration)
 * [Campaign v8](https://experienceleague.adobe.com/ko/docs/campaign/campaign-v8/permissions/gs-permissions)
-* [Campaign Standard](https://experienceleague.adobe.com/en/docs/campaign-web/acs-to-ac/user-management-acs)
-* [상거래](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/ims/adobe-ims-config)
-* [Dynamic Media Classic](https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
+* [Campaign Standard](https://experienceleague.adobe.com/ko/docs/campaign-web/acs-to-ac/user-management-acs)
+* [상거래](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/ims/adobe-ims-config)
+* [Dynamic Media Classic](https://experienceleague.adobe.com/ko/docs/dynamic-media-classic/using/setup/administration-setup#user_administration)
 * [Experience Manager as a Cloud Service](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/onboarding/journey/admin-console)
-* [Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/ui/overview) 및 [데이터 수집](https://experienceleague.adobe.com/en/docs/experience-platform/tags/admin/user-permissions)
-* [성과 마케팅을 위한 GenStudio](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
-* [Journey Optimizer](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/access-control/permissions)
-* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/admin/user-management)
-* [Journey Orchestration](https://experienceleague.adobe.com/en/docs/journeys/using/starting-with-journeys/access-management)&#x200B;(이전)
-* [Marketo Engage](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
-* [Marketo Measure](https://experienceleague.adobe.com/en/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
-* [Marketing Campaign Analytics](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/data-governance/access-controls)
-* [대상](https://experienceleague.adobe.com/en/docs/target/using/administer/start-target)
-* [Workfront](https://experienceleague.adobe.com/en/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
+* [Experience Platform](https://experienceleague.adobe.com/ko/docs/experience-platform/access-control/ui/overview) 및 [데이터 수집](https://experienceleague.adobe.com/ko/docs/experience-platform/tags/admin/user-permissions)
+* [성과 마케팅을 위한 GenStudio](https://experienceleague.adobe.com/ko/docs/genstudio-for-performance-marketing/user-guide/intro/product-provisioning)
+* [Journey Optimizer](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/access-control/permissions)
+* [Journey Optimizer B2B Edition](https://experienceleague.adobe.com/ko/docs/journey-optimizer-b2b/user/admin/user-management)
+* [Journey Orchestration](https://experienceleague.adobe.com/ko/docs/journeys/using/starting-with-journeys/access-management)&#x200B;(이전)
+* [Marketo Engage](https://experienceleague.adobe.com/ko/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)
+* [Marketo Measure](https://experienceleague.adobe.com/ko/docs/marketo-measure/using/configuration-and-setup/getting-started-with-marketo-measure/adobe-admin-console-setup)
+* [Marketing Campaign Analytics](https://experienceleague.adobe.com/ko/docs/marketing-campaign-analytics/using/data-governance/access-controls)
+* [대상](https://experienceleague.adobe.com/ko/docs/target/using/administer/start-target)
+* [Workfront](https://experienceleague.adobe.com/ko/docs/workfront/using/administration-and-setup/add-users/create-manage-users/admin-console)
 
 모든 Adobe 애플리케이션에 대한 대부분의 Admin Console 도움말은 [Enterprise 및 Teams 관리 가이드](https://helpx.adobe.com/kr/enterprise/admin-guide.html)에 있습니다.
 
